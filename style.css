@@ -43,6 +43,7 @@ body{
     width: 30%;
     display: flex;
     flex-direction: column;
+
 }
 
 .down2{
@@ -62,7 +63,7 @@ body{
     background-color: blue;
 }
 
-.b1{
+.hp1{
     width: 20%;
     display: flex;
     align-items: center;
@@ -70,7 +71,7 @@ body{
     gap: 4px;
 }
 
-.b2{
+.hp2{
     background-color: rgb(43, 39, 34);
     border-radius: 16px;
     width: 60%;
@@ -78,7 +79,7 @@ body{
     position: relative;
 }
 
-.barrinha{
+.barrinhaHp{
     background-color: rgb(25, 145, 31);
     border-radius: 16px;
     height: 100%;
@@ -86,7 +87,23 @@ body{
     transition: width 0.5s;
 }
 
-#vida{
+.barrinhaSta{
+    background-color:rgb(120, 181, 231);
+    border-radius: 16px;
+    height: 100%;
+    width: 100%;    
+    transition: width 0.5s;
+}
+
+.barrinhaMan{
+    background-color: rgb(222, 240, 60);
+    border-radius: 16px;
+    height: 100%;
+    width: 100%;    
+    transition: width 0.5s;
+}
+
+#vida, #stamina, #mana{
     height: 100%;
     width: 100%;
     position: absolute;
@@ -98,13 +115,15 @@ body{
 }
 
 
-.b3{
+.hp3{
     width: 20%;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 4px;
 }
+
+
 
 button{
     padding: 8px;
@@ -130,7 +149,7 @@ button{
 .ImagemPersonagem{
     width: 40%;
     height: 100%;
-    background-color: blueviolet;
+    background-color: rgb(62, 27, 95);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -141,3 +160,87 @@ button{
 .imagemPerso{
     width: 60%;
 }
+
+.Atributo{
+    background-color: rgb(218, 147, 203);
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+}
+
+.circulo{
+    background-color: rgb(93, 219, 125);
+    width: 70%;
+    height: 100%;
+    border-radius: 100%;
+    position: absolute;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo2{
+    background-color: rgb(66, 160, 94);
+    width: 90%;
+    height: 90%;
+    border-radius: 100%;
+    position: absolute;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.textinho{
+    position: absolute;
+    z-index: 0;
+    font-size: 50px;
+    color: aliceblue;
+
+}
+
+.atributos{
+    background-color: rgb(17, 87, 38);
+    color: azure;
+    border-radius: 50%;
+    height: 9vh;
+    width: 9vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.atributo1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 65%;
+    height: 30%;
+    position: relative;
+    z-index: 1;
+}
+
+.atributo2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 78%;
+    height: 40%;
+    position: relative;
+    z-index: 1;
+}
+
+.atributo3{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 65%;
+    height: 30%;
+    position: relative;
+    z-index: 1;
+}
+
