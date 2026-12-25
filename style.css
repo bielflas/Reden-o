@@ -1,6 +1,12 @@
 * {
     margin: 0;
 }
+.todaTela{
+    background-image: url(https://images.pexels.com/photos/30018093/pexels-photo-30018093.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
 
 body{
     display: flex;
@@ -8,10 +14,18 @@ body{
 }
 
 .up{
-    background-color: rgb(86, 158, 158);
+    background-color: rgb(15, 20, 20);
     min-height: 8vh;
     margin: 1vh;
     display: flex;
+    border-radius: 8px;
+    color: white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
 }
 
 .esquerda{
@@ -32,18 +46,17 @@ body{
 }
 
 .down{
-    background-color: blueviolet;
     min-height: 90vh;
     display: flex;
     justify-content: space-around;
 }
 
 .down1{
-    background-color: brown;
+    background-color: rgb(15, 20, 20);
     width: 30%;
     display: flex;
     flex-direction: column;
-
+    border-radius: 12px;
 }
 
 .down2{
@@ -129,9 +142,6 @@ button{
     padding: 8px;
 }
 
-.todaTela{
-    background-color: blue;
-}
 
 .Personagem{
     height: 20%;
@@ -210,9 +220,14 @@ button{
     height: 9vh;
     width: 9vh;
     display: flex;
-    justify-content: center;
+    justify-content: end;
     align-items: center;
+    flex-direction: column;
+    border: solid 8px rgba(9, 117, 50, 0.747);
+    position: relative;
+    z-index: 1;
 }
+
 
 .atributo1{
     display: flex;
@@ -244,3 +259,66 @@ button{
     z-index: 1;
 }
 
+.titulo{
+    display: flex;
+    justify-content: center;
+    color: rgb(228, 243, 255);
+    font-size: 20px;
+}
+
+.botoes{
+    background-color: rgb(27, 44, 35);
+    border: solid 3px rgb(51, 63, 49);
+    border-radius: 5px;
+    display: inline-flex;
+    width: 50px;
+    height: 40px;
+    font-size: 16px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor:pointer;
+}
+
+.botoes:hover{
+    background-color: rgba(217, 221, 215, 0.363);
+}
+
+
+.pericia{
+    display: flex;
+    flex-direction: column;
+    background-color: aqua;
+    height: 60%;
+}
+
+.dado{
+    display: flex;
+    background-color: rgb(193, 193, 201);
+    margin: 0 16px;
+    font-size: 20px;
+    height: 7%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titulo2{
+    height: 13%;
+    display: flex;
+    align-items: center;
+}
+
+.rolarDado{
+
+}
+
+.dado1{
+    display: flex;
+    gap: 8px;
+}
+
+.dado2{
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+}
