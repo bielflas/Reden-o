@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+}
+.todaTela{
+    background-image: url(https://images.pexels.com/photos/30018093/pexels-photo-30018093.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    width: 100%;
+  }
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: relative;
+}
+
+.up{
+    background-color: rgb(15, 20, 20);
+    min-height: 8vh;
+    margin: 1vh;
+    display: flex;
+    border-radius: 8px;
+    color: white;
+    
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.esquerda{
+    width: 40%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 0 30px;
+}
+
+.direita{
+    width: 60%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin: 0 50px;
+    font-size: 30px;
+}
+
+.down{
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+.down1, .down2, .down3{
+    background-color: rgb(15, 20, 20);
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    color: white;
+    border: solid 3px rgb(49, 68, 49) ;
+}
+
+.down2{
+    width: 30%;
+}
+
+.down3{
+    width: 30%;
+}
+
+.Barra{
+    height: 10%;
+    display: flex;
+    align-items: center;
+}
+
+.hp1{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.hp2{
+    background-color: rgb(43, 39, 34);
+    border-radius: 16px;
+    width: 60%;
+    height: 60%;
+    position: relative;
+}
+
+.barrinhaHp{
+    background-color: rgb(25, 145, 31);
+    border-radius: 16px;
+    height: 100%;
+    width: 100%;    
+    transition: width 0.5s;
+}
+
+.barrinhaSta{
+    background-color:rgb(120, 181, 231);
+    border-radius: 16px;
+    height: 100%;
+    width: 100%;    
+    transition: width 0.5s;
+}
+
+.barrinhaMan{
+    background-color: rgb(174, 190, 23);
+    border-radius: 16px;
+    height: 100%;
+    width: 100%;    
+    transition: width 0.5s;
+}
+
+#vida, #stamina, #mana{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.hp3{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+
+
+
+
+
+.Personagem{
+    height: 25%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+.InformacoesPersonagem{
+    width: 60%;
+    height: 100%;
+}
+
+.informacoesUm{
+  height: 40%;
+  display: flex;
+  gap: 8px;
+  align-items: end;
+  margin: 0 0 0 4px;
+}
+
+.informacoesDois{
+  height: 25%;
+  display: flex;
+  align-items: end;
+  margin: 0 0 12px 12px;
+}
+
+.linha{
+  background-color: rgba(133, 224, 91, 0.514);
+  height: 1px;
+  width: 95%;
+  display: flex;
+  justify-self: center;
+  margin: 0 24px 0 0;
+}
+
+.ImagemPersonagem{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.imagemPerso{
+    width: 60%;
+}
+
+.Atributo{
+    height: 45%;
+    width: 100%;
+    margin-top: 30px ;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+}
+
+.circulo{
+    background-color: rgb(93, 219, 125);
+    width: 65%;
+    height: 100%;
+    border-radius: 100%;
+    position: absolute;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo2{
+    border: solid 4px greenyellow;
+    background-color: rgb(66, 160, 94);
+    width: 90%;
+    height: 90%;
+    border-radius: 100%;
+    position: absolute;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.textinho{
+    position: absolute;
+    z-index: 0;
+    font-size: 50px;
+    color: aliceblue;
+
+}
+
+.atributos{
+    background-color: rgb(17, 87, 38);
+    color: azure;
+    border-radius: 50%;
+    height: 9vh;
+    width: 9vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+    border: solid 8px rgba(9, 117, 50, 0.747);
+    position: relative;
+    z-index: 1;
+}
+
+
+.atributo1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 65%;
+    height: 30%;
+    position: relative;
+    z-index: 1;
+}
+
+.atributo2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 78%;
+    height: 40%;
+    position: relative;
+    z-index: 1;
+}
+
+.atributo3{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 65%;
+    height: 30%;
+    position: relative;
+    z-index: 1;
+}
+
+.title{
+    display: flex;
+    align-items: end;
+    width: 35%;
+    height: 10%;
+    margin: 0 0 0 25px;
+    font-family:cursive;
+}
+
+
+.recursos{
+    background-color: rgb(32, 92, 32);
+    border: solid 4px rgb(2, 63, 2);
+}
+
+.titulo{
+    display: flex;
+    justify-content: center;
+    color: rgb(228, 243, 255);
+    font-size: 20px;
+}
+
+.botoes{
+    background-color: rgb(27, 44, 35);
+    border: solid 3px rgb(51, 63, 49);
+    border-radius: 5px;
+    display: inline-flex;
+    width: 50px;
+    height: 40px;
+    font-size: 16px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor:pointer;
+}
+
+.botoes:hover{
+    background-color: rgba(217, 221, 215, 0.363);
+}
+
+
+.pericia{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    height: 60%;
+}
+
+.dado{
+    display: flex;
+    background-color: rgba(14, 53, 24, 0.445);
+    margin: 0 16px;
+    font-size: 20px;
+    height: 7%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titulo2{
+    height: 13%;
+    display: flex;
+    align-items: center;
+}
+
+.rolarDado{
+
+}
+
+.dado1{
+    display: flex;
+    gap: 8px;
+}
+
+.dado2{
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+}
